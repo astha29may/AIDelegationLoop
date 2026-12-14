@@ -1,0 +1,12 @@
+{
+  "name": "2026-11 invoice template missed",
+  "old": "Pro",
+  "new": "Team",
+  "history": ["CHANGELOG.md"],
+  "repo": {
+    "src/plans.py": "TIER = 'Pro'\nPRODUCT_NAME = 'Proportional Billing'",
+    "docs/plans.md": "The Pro plan includes 10 seats. Product updates ship weekly.",
+    "templates/invoice.html": "<p>Plan: Pro</p>",
+    "CHANGELOG.md": "1.2 added the Pro plan"
+  }
+}

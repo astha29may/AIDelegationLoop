@@ -1,0 +1,11 @@
+{
+  "name": "2026-09 rename Starter to Basic",
+  "old": "Starter",
+  "new": "Basic",
+  "history": ["CHANGELOG.md"],
+  "repo": {
+    "src/plans.py": "TIER = 'Starter'",
+    "docs/plans.md": "The Starter plan includes 3 seats.",
+    "CHANGELOG.md": "0.9 added the Starter plan"
+  }
+}

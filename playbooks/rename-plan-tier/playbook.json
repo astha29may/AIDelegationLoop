@@ -1,0 +1,7 @@
+{
+  "name": "rename-plan-tier",
+  "version": 1,
+  "locations": ["src/*", "docs/*"],
+  "checks": ["old_name_in_locations", "history_untouched"],
+  "allowed": ["CHANGELOG.md"]
+}
