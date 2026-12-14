@@ -4,7 +4,7 @@
 
 *Part 2 of 2. [Part 1](https://medium.com/towards-artificial-intelligence/the-ai-delegation-loop-stop-building-an-agent-for-every-job-6d16c09f41f0) introduced the AI Delegation Loop. This part builds a runnable, zero-dependency Python implementation: a versioned playbook, harness-owned proof checks, a six-stage control loop, a `pass^k` review gate, model-scoped autonomy, and a run ledger.*
 
-**Companion repository:** [GitHub — AI Delegation Loop Demo](https://github.com/YOUR-USERNAME/ai-delegation-loop) *(replace with your published repo URL)*.
+**Companion repository:** [github.com/astha29may/AIDelegationLoop](https://github.com/astha29may/AIDelegationLoop)
 
 ## What we build
 
@@ -235,7 +235,7 @@ Running the default deterministic demo (`python3 run_demo.py`) gives:
 == Run 1 with playbook v1 (2026-11 invoice template missed) | agent=stand-in
    decision: accept | requires_approval: False | checks failed: none | actually correct: False
    -> an accepted run that is wrong is an ESCAPE
-   autonomy after escape: needs approval = True
+   autonomy after incident: needs approval = True
 
 == Stage 6: the agent proposes, the review gate decides (pass^1)
    [too broad: let the agent edit every file] -> REJECTED
@@ -330,7 +330,7 @@ Every escape appends a fixture to `cases/`, turning each production miss into a 
 4. Scope autonomy to `(playbook_version, model_id)` over a **sliding window**, and let a single escape reset it to human approval.
 5. Log every run and gate decision to a ledger and track **escape rate** first.
 
-Clone the [companion repository](https://github.com/YOUR-USERNAME/ai-delegation-loop), run `python3 run_demo.py --llm --trials 3` against your own model, and adapt `playbooks/rename-plan-tier/` to a job your team runs every week.
+Clone the [companion repository](https://github.com/astha29may/AIDelegationLoop), run `python3 run_demo.py --llm --trials 3` against your own model, and adapt `playbooks/rename-plan-tier/` to a job your team runs every week.
 
 ## Sources
 
